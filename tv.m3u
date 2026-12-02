@@ -60,7 +60,7 @@ https://freem3u.xyz/api/live/play.m3u8?vid=192
 https://freem3u.xyz/api/live/play.m3u8?vid=9
 
 #EXTINF:-1 tvg-id="htv5" tvg-group-logo="" group-title="HTV" tvg-logo="https://raw.githubusercontent.com/ntd249/logochannel/refs/heads/main/HTV5_BChannel.png",HTV5
-https://freem3u.xyz/api/live/play.m3u8?vid=151
+https://tv.vietanhtv.top/vieon/vieon.php?id=an-vien-hd
 
 #EXTINF:-1 tvg-id="htv7hd" group-title="HTV" tvg-logo="https://i.imgur.com/RSlvzAs.png",HTV7
 https://freem3u.xyz/api/live/play.m3u8?vid=193
@@ -69,7 +69,7 @@ https://freem3u.xyz/api/live/play.m3u8?vid=193
 https://freem3u.xyz/api/live/play.m3u8?vid=194
 
 #EXTINF:-1 tvg-id="htvthethaohd" group-title="HTV" tvg-logo="https://i.imgur.com/z7NOxJ3.png", HTV Thể Thao
-https://vmttv.dpdns.org/tv360/?id=htv-the-thao
+https://tv.vietanhtv.top/vieon/vieon.php?id=htv-the-thao
 
 #EXTINF:0 tvg-id="dongthap1" group-title="Địa phương" tvg-logo="https://i.imgur.com/UfOw13y.png",Đồng Tháp 1
 https://freem3u.xyz/api/live/play.m3u8?vid=54
@@ -87,10 +87,10 @@ https://freem3u.xyz/api/live/play.m3u8?vid=26
 https://freem3u.xyz/api/live/play.m3u8?vid=219
 
 #EXTINF:-1 tvg-id="vinhlong4hd" group-title="Địa phương" tvg-logo="https://i.imgur.com/xYalJzh.png",Vĩnh Long 4
-https://freem3u.xyz/api/live/play.m3u8?vid=220
+https://tv.vietanhtv.top/vieon/vieon.php?id=thvl4-hd
 
 #EXTINF:-1 tvg-id="vinhlong5hd" group-title="Địa phương" tvg-logo="https://raw.githubusercontent.com/ntd249/logochannel/refs/heads/main/THVL5_VinhLong.png",Vĩnh Long 5
-https://freem3u.xyz/api/live/play.m3u8?vid=91
+https://tv.vietanhtv.top/vieon/vieon.php?id=tra-vinh-1
 
 #--*.*--HTVC--*.*--#
 #EXTINF:-1 tvg-id="htvcthuanviet" group-title="HTVC" tvg-logo="https://i.imgur.com/xmISDWo.png" ,HTVC Thuần Việt
