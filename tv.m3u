@@ -45,10 +45,10 @@ https://vmttv.dpdns.org/tv360/?id=9951
 https://vmttv.dpdns.org/tv360/?id=20
 
 #EXTINF:-1 tvg-id="qpvnhd" group-title="Thiết yếu" tvg-logo="https://i.imgur.com/UIGZw0y.png",QPVN
-https://freem3u.xyz/api/live/play.m3u8?vid=19
+https://vmttv.dpdns.org/tv360/?id=19
 #--*.*--HTV--*.*--#
 #EXTINF:-1 tvg-id="htv1" tvg-group-logo="https://bom.so/uJvwTF" group-title="HTV" tvg-logo="https://i.imgur.com/oLm4dbV.png",HTV1
-https://freem3u.xyz/api/live/play.m3u8?vid=190
+https://vmttv.dpdns.org/tv360/?id=190
 
 #EXTINF:-1 tvg-id="htv2hd" group-title="HTV" tvg-logo="https://i.imgur.com/f3KlwDX.png",HTV2
 https://tv.vietanhtv.top/vieon/vieon.php?id=vie-channel-htv2-hd
@@ -256,13 +256,13 @@ https://vmttv.dpdns.org/tv360/?id=31
 https://vmttv.dpdns.org/tv360/?id=hitv
 
 #EXTINF:-1 group-title="VTVcab" tvg-logo="https://i.imgur.com/7GSKm46.png",ON Vie Giải Trí 
-https://freem3u.xyz/api/live/play.m3u8?vid=180
+https://vmttv.dpdns.org/tv360/?id=180
 #EXTINF:-1 group-title="VTVcab" tvg-logo="https://i.imgur.com/MPNlpzb.png",ON Phim Việt 
 https://vmttv.dpdns.org/tv360/?id=vtvcab-2-phim-viet-hd
 #EXTINF:-1 group-title="VTVcab" tvg-logo="https://i.imgur.com/765Y3jw.png",ON Movies 
-https://freem3u.xyz/api/live/play.m3u8?vid=181
+https://vmttv.dpdns.org/tv360/?id=181
 #EXTINF:-1 group-title="VTVcab" tvg-logo="https://i.imgur.com/87JEXEQ.png",ON E Channel 
-https://freem3u.xyz/api/live/play.m3u8?vid=182
+https://vmttv.dpdns.org/tv360/?id=182
 #EXTINF:-1 tvg-id="onsports" group-title="VTVcab" tvg-logo="https://r2.epg.io.vn/2026-09-17/16.png", On Sports 50fps
 #EXTVLCOPT:http-user-agent=Dalvik/2.1.0
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
@@ -288,27 +288,27 @@ https://livevlisctcdnw.seenow.vn/Live_DASHDRM1/THETHAO_TINTUC_HD/manifest.mpd
 #KODIPROP:inputstream.adaptive.license_key=f3d73b3a9b89462ebf7911004ea3b3b9:2e547a81ff90aa02648cb9e3f79e7339
 https://livevliatmcdw.seenow.vn/live/data8/BONGDA_HD/Live_DASHDRM/BONGDA_HD.mpd
 #EXTINF:-1 group-title="VTVcab" tvg-logo="https://i.imgur.com/nqwVkmM.png",ON O2TV
-https://freem3u.xyz/api/live/play.m3u8?vid=136
+https://vmttv.dpdns.org/tv360/?id=136
 #EXTINF:-1 group-title="VTVcab" tvg-logo="https://i.imgur.com/YFmPo7l.png",ON BiBi
-https://freem3u.xyz/api/live/play.m3u8?vid=178
+https://vmttv.dpdns.org/tv360/?id=178
 #EXTINF:-1 group-title="VTVcab" tvg-logo="https://i.imgur.com/jp57P0v.png",ON Info TV
-https://freem3u.xyz/api/live/play.m3u8?vid=189
+https://vmttv.dpdns.org/tv360/?id=189
 #EXTINF:-1 group-title="VTVcab" tvg-logo="https://i.imgur.com/6f9ngwY.png",ON Cine
-https://freem3u.xyz/api/live/play.m3u8?vid=176
+https://vmttv.dpdns.org/tv360/?id=176
 #EXTINF:-1 group-title="VTVcab" tvg-logo="https://i.imgur.com/6LQ0Z1O.png",ON Style TV
-https://freem3u.xyz/api/live/play.m3u8?vid=184
+https://vmttv.dpdns.org/tv360/?id=184
 #EXTINF:-1 group-title="VTVcab" tvg-logo="https://i.imgur.com/45BXPY3.png",ON Music 
-https://freem3u.xyz/api/live/play.m3u8?vid=185
+https://vmttv.dpdns.org/tv360/?id=185
 #EXTINF:-1 group-title="VTVcab" tvg-logo="https://i.imgur.com/hHYzxmS.png",ON Trending TV
-https://freem3u.xyz/api/live/play.m3u8?vid=186
+https://vmttv.dpdns.org/tv360/?id=186
 #EXTINF:-1 group-title="VTVcab" tvg-logo="https://i.imgur.com/n7QICK7.png",ON Vie DRAMAS
-https://freem3u.xyz/api/live/play.m3u8?vid=177
+https://vmttv.dpdns.org/tv360/?id=177
 #EXTINF:-1 group-title="VTVcab" tvg-logo="https://i.imgur.com/R82M53x.png",ON VFamily
-https://freem3u.xyz/api/live/play.m3u8?vid=187
+https://vmttv.dpdns.org/tv360/?id=187
 #EXTINF:-1 group-title="VTVcab" tvg-logo="https://i.imgur.com/3XEFbua.png", ON Kids
-https://freem3u.xyz/api/live/play.m3u8?vid=179
+https://vmttv.dpdns.org/tv360/?id=179
 #EXTINF:-1 group-title="VTVcab" tvg-logo="https://i.imgur.com/2xT5HFx.png",ON Life
-https://freem3u.xyz/api/live/play.m3u8?vid=188
+https://vmttv.dpdns.org/tv360/?id=188
 #EXTINF:-1 tvg-id="ongolf" group-title="VTVcab" tvg-logo="https://r2.epg.io.vn/2026-09-17/33.png", On Golf
 https://vmttv.dpdns.org/tv360/?id=vtvcab-23-golf-channel
 
@@ -413,28 +413,28 @@ https://livevlisctcdnw.seenow.vn/livesnv2/MUSICBOX/manifest.mpd
 https://livevlisctcdnw.seenow.vn/Live_DASHDRM1/WO/manifest.mpd
 #QUỐC TẾ
 #EXTINF:-1 tvg-id="kix" tvg-name="Kix" tvg-logo="https://i.imgur.com/pxigRGm.png" group-title="Quốc Tế", Kix
-https://freem3u.xyz/api/live/play.m3u8?vid=9901
+https://vmttv.dpdns.org/tv360/?id=9901
 
 #EXTINF:-1 tvg-id="davinci" tvg-name="Da Vinci" tvg-logo="https://i.imgur.com/t9fzARL.png" group-title="Quốc Tế",Da Vinci
 https://vmttv.dpdns.org/tv360/?id=davinci-hd
 
 #EXTINF:-1 tvg-id="dw" tvg-name="Dw" tvg-logo="https://i.imgur.com/Ppi36a4.png" group-title="Quốc Tế",DW
-https://freem3u.xyz/api/live/play.m3u8?vid=109
+https://vmttv.dpdns.org/tv360/?id=109
 
 #EXTINF:-1 tvg-id="kbsworld" tvg-name="Kbs World" tvg-logo="https://i.imgur.com/vylHBC8.png" group-title="Quốc Tế",KBS World
-https://freem3u.xyz/api/live/play.m3u8?vid=213
+https://vmttv.dpdns.org/tv360/?id=213
 
 #EXTINF:-1 tvg-id="nhkworld" tvg-name="NHK World" tvg-logo="https://i.imgur.com/Et3vExm.png" group-title="Quốc Tế",NHK World
-https://freem3u.xyz/api/live/play.m3u8?vid=106
+https://vmttv.dpdns.org/tv360/?id=106
 
 #EXTINF:-1 tvg-id="outdoorhd" tvg-name="Outdoor Channel" tvg-logo="https://i.imgur.com/x4zXtYX.png" group-title="Quốc Tế",Outdoor Channel
-https://freem3u.xyz/api/live/play.m3u8?vid=216
+https://vmttv.dpdns.org/tv360/?id=216
 
 #EXTINF:-1 tvg-id="afnhd" tvg-name="Asian Food Network" tvg-logo="https://i.imgur.com/KL9oaqc.png" group-title="Quốc Tế",Asian Food Network
-https://freem3u.xyz/api/live/play.m3u8?vid=215
+https://vmttv.dpdns.org/tv360/?id=215
 
 #EXTINF:-1 tvg-id="arirang" group-title="Quốc Tế" tvg-logo="https://i.ytimg.com/vi/ZqVyukYe4YM/hq720.jpg",Arirang
-https://freem3u.xyz/api/live/play.m3u8?vid=111
+https://vmttv.dpdns.org/tv360/?id=111
 
 #EXTINF:-1 tvg-id="abcaustralia" group-title="Quốc Tế" tvg-logo="https://raw.githubusercontent.com/PhatBee/phatbeetv/refs/heads/main/logo/MSky/ABCAustralia.png", ABC Australia HD
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
