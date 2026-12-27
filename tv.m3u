@@ -114,7 +114,14 @@ https://vmttv.dpdns.org/tv360/?id=220
 https://vmttv.dpdns.org/tv360/?id=91
 #EXTINF:-1 tvg-id="thvl-fast_phim" group-title="Địa phương" tvg-logo="https://static3.thvli.vn/assets/thumbnail/2026/11/09/vombh4o4_buttonchanels_thvl_2026_phim.png",thvl phim
 https://amg30823-amg30823c5-amgplt0985.playout.now3.amagi.tv/ts-ap-s1-n1/playlist/amg30823-amg30823c5-amgplt0985/playlist.m3u8
-#--*.*--HTVC--*.*--#
+#EXTINF:-1 tvg-id="thvl-giai-tri" group-title="Địa phương" tvg-logo="https://static3.thvli.vn/assets/thumbnail/2026/11/09/j159617q_buttonchanels_thvl_2026_giaitri.png",thvl giải trí
+https://amg30823-amg30823c6-amgplt0985.playout.now3.amagi.tv/ts-ap-s1-n1/playlist/amg30823-amg30823c6-amgplt0985/playlist.m3u8
+
+#EXTINF:-1 tvg-id="thvl-thieu-nhi" group-title="Địa phương" tvg-logo="https://static3.thvli.vn/assets/thumbnail/2026/11/09/ch99vpqy_buttonchanels_thvl_2026_thieunhi.png",thvl thiếu nhi
+https://amg30823-amg30823c7-amgplt0985.playout.now3.amagi.tv/ts-ap-s1-n1/playlist/amg30823-amg30823c7-amgplt0985/playlist.m3u8
+
+#EXTINF:-1 tvg-id="thvl-fast_chuyen-de" group-title="Địa phương" tvg-logo="https://static3.thvli.vn/assets/thumbnail/2026/11/09/83hnkzf9_buttonchanels_thvl_2026_chuyende.png",thvl chuyên đề
+https://amg30823-amg30823c8-amgplt0985.playout.now3.amagi.tv/ts-ap-s1-n1/playlist/amg30823-amg30823c8-amgplt0985/playlist.m3u8
 #EXTINF:-1 tvg-id="htvcthuanviet" group-title="HTVC" tvg-logo="https://i.imgur.com/xmISDWo.png" ,HTVC Thuần Việt
 https://vmttv.dpdns.org/tv360/?id=13
 
