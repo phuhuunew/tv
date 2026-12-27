@@ -3,7 +3,7 @@
 
 # VTV
 #EXTINF:-1 tvg-id="vtv1" tvg-group-logo="https://bom.so/ZnBKQ7" group-title="VTV" tvg-logo="https://raw.githubusercontent.com/ntd249/logochannel/refs/heads/main/VTV1.png",VTV1
-https://vmttv.dpdns.org/tv360/?id=vtv1
+https://fast.vimai.io/fast-presigned-stream/t/sctv/c/13/viet-nam-360/playlist.m3u8
 
 #EXTINF:-1 tvg-id="vtv2" group-title="VTV" tvg-logo="https://raw.githubusercontent.com/ntd249/logochannel/refs/heads/main/VTV2.png",VTV2
 https://vmttv.dpdns.org/tv360/?id=vtv2
