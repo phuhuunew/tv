@@ -114,10 +114,10 @@ https://vmttv.dpdns.org/tv360/?id=220
 https://vmttv.dpdns.org/tv360/?id=91
 #EXTINF:-1 tvg-id="thvl-fast_phim" group-title="Địa phương" tvg-logo="https://static3.thvli.vn/assets/thumbnail/2026/11/09/vombh4o4_buttonchanels_thvl_2026_phim.png",thvl phim
 https://amg30823-amg30823c5-amgplt0985.playout.now3.amagi.tv/ts-ap-s1-n1/playlist/amg30823-amg30823c5-amgplt0985/playlist.m3u8
-#EXTINF:-1 tvg-id="thvl-giai-tri" group-title="Địa phương" tvg-logo="https://static3.thvli.vn/assets/thumbnail/2026/11/09/j159617q_buttonchanels_thvl_2026_giaitri.png",thvl giải trí
+#EXTINF:-1 tvg-id="thvl-fast_giai-tri" group-title="Địa phương" tvg-logo="https://static3.thvli.vn/assets/thumbnail/2026/11/09/j159617q_buttonchanels_thvl_2026_giaitri.png",thvl giải trí
 https://amg30823-amg30823c6-amgplt0985.playout.now3.amagi.tv/ts-ap-s1-n1/playlist/amg30823-amg30823c6-amgplt0985/playlist.m3u8
 
-#EXTINF:-1 tvg-id="thvl-thieu-nhi" group-title="Địa phương" tvg-logo="https://static3.thvli.vn/assets/thumbnail/2026/11/09/ch99vpqy_buttonchanels_thvl_2026_thieunhi.png",thvl thiếu nhi
+#EXTINF:-1 tvg-id="thvl-fast_thieu-nhi" group-title="Địa phương" tvg-logo="https://static3.thvli.vn/assets/thumbnail/2026/11/09/ch99vpqy_buttonchanels_thvl_2026_thieunhi.png",thvl thiếu nhi
 https://amg30823-amg30823c7-amgplt0985.playout.now3.amagi.tv/ts-ap-s1-n1/playlist/amg30823-amg30823c7-amgplt0985/playlist.m3u8
 
 #EXTINF:-1 tvg-id="thvl-fast_chuyen-de" group-title="Địa phương" tvg-logo="https://static3.thvli.vn/assets/thumbnail/2026/11/09/83hnkzf9_buttonchanels_thvl_2026_chuyende.png",thvl chuyên đề
@@ -341,11 +341,8 @@ https://vmttv.dpdns.org/tv360/?id=188
 #EXTINF:-1 tvg-id="ongolf" group-title="VTVcab" tvg-logo="https://r2.epg.io.vn/2026-09-17/33.png", On Golf
 https://vmttv.dpdns.org/tv360/?id=vtvcab-23-golf-channel
 
-#EXTINF:-1 tvg-id="sctv1hd" tvg-group-logo="https://bom.so/wJ7RFL" group-title="SCTV" tvg-logo="https://raw.githubusercontent.com/PhatBee/phatbeetv/refs/heads/main/logo/SCTV/SCTV1.png",SCTV1
-https://vtvgolive-sctvdrm.vtvdigital.vn/manifest/sctv1/master.m3u8
-
 #EXTINF:-1 tvg-id="sctv2hd" group-title="SCTV" tvg-logo="https://raw.githubusercontent.com/PhatBee/phatbeetv/refs/heads/main/logo/SCTV/SCTV2.png",SCTV2 TODAY TV
-https://freem3u.xyz/api/live/play.m3u8?vid=201
+https://vtvgolive-sctvdrm.vtvdigital.vn/manifest/sctv2/master.m3u8
 
 #EXTINF:-1 tvg-id="sctv3hd" group-title="SCTV" tvg-logo="https://raw.githubusercontent.com/PhatBee/phatbeetv/refs/heads/main/logo/SCTV/SCTV3.png",SCTV3 (Kênh thiếu nhi) | SEE TV
 https://vtvgolive-sctvdrm.vtvdigital.vn/manifest/sctv3/master.m3u8
@@ -354,7 +351,7 @@ https://vtvgolive-sctvdrm.vtvdigital.vn/manifest/sctv3/master.m3u8
 https://vtvgolive-sctvdrm.vtvdigital.vn/manifest/sctv4/master.m3u8
 
 #EXTINF:-1 tvg-id="sctv6hd" group-title="SCTV" tvg-logo="https://raw.githubusercontent.com/PhatBee/phatbeetv/refs/heads/main/logo/SCTV/SCTV6.png",SCTV6 (Giải trí thế hệ mới)
-https://freem3u.xyz/api/live/play.m3u8?vid=232
+https://vtvgolive-sctvdrm.vtvdigital.vn/manifest/sctv6/master.m3u8
 
 #EXTINF:-1 tvg-id="sctv7hd" group-title="SCTV" tvg-logo="https://raw.githubusercontent.com/PhatBee/phatbeetv/refs/heads/main/logo/SCTV/SCTV7.png",SCTV7 (Kênh sân khấu)
 https://vtvgolive-sctvdrm.vtvdigital.vn/manifest/sctv7/master.m3u8
