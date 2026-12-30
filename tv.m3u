@@ -69,34 +69,34 @@ https://vmttv.dpdns.org/tv360/?id=20
 https://vmttv.dpdns.org/tv360/?id=19
 #--*.*--HTV--*.*--#
 #EXTINF:-1 tvg-id="htv1" tvg-group-logo="https://bom.so/uJvwTF" group-title="HTV" tvg-logo="https://i.imgur.com/oLm4dbV.png",HTV1
-https://vmttv.dpdns.org/tv360/?id=190
+https://tv.vietanhtv.top/vieon/vieon.php?id=htv1
 
 #EXTINF:-1 tvg-id="htv2hd" group-title="HTV" tvg-logo="https://i.imgur.com/f3KlwDX.png",HTV2
 https://tv.vietanhtv.top/vieon/vieon.php?id=vie-channel-htv2-hd
 
 #EXTINF:-1 tvg-id="htv3" group-title="HTV" tvg-logo="https://i.imgur.com/2iE01Ca.png",HTV3
-https://vmttv.dpdns.org/tv360/?id=192
+https://tv.vietanhtv.top/vieon/vieon.php?id=htv3
 
 #EXTINF:-1 tvg-id="htv4" group-title="HTV" tvg-logo="https://raw.githubusercontent.com/ntd249/logochannel/refs/heads/main/HTV4.png",HTV4
-https://vmttv.dpdns.org/tv360/?id=9
+https://tv.vietanhtv.top/vieon/vieon.php?id=htv-key
 
 #EXTINF:-1 tvg-id="htv5" tvg-group-logo="" group-title="HTV" tvg-logo="https://raw.githubusercontent.com/ntd249/logochannel/refs/heads/main/HTV5_BChannel.png",HTV5
-https://vmttv.dpdns.org/tv360/?id=151
+https://tv.vietanhtv.top/vieon/vieon.php?id=an-vien-hd
 
 #EXTINF:-1 tvg-id="htv7hd" group-title="HTV" tvg-logo="https://i.imgur.com/RSlvzAs.png",HTV7
-https://vmttv.dpdns.org/tv360/?id=193
+https://tv.vietanhtv.top/vieon/vieon.php?id=htv7-hd
 
 #EXTINF:-1 tvg-id="htv9hd" group-title="HTV" tvg-logo="https://i.imgur.com/wdS7Cr9.png",HTV9
-https://vmttv.dpdns.org/tv360/?id=194
+https://tv.vietanhtv.top/vieon/vieon.php?id=htv9-hd
 
 #EXTINF:-1 tvg-id="htvthethaohd" group-title="HTV" tvg-logo="https://i.imgur.com/z7NOxJ3.png", HTV Thể Thao
 https://tv.vietanhtv.top/vieon/vieon.php?id=htv-the-thao
 
 #EXTINF:0 tvg-id="dongthap1" group-title="Địa phương" tvg-logo="https://i.imgur.com/UfOw13y.png",Đồng Tháp 1
-https://618b88f69e53b.streamlock.net/THDT/thdttv/playlist.m3u8
+https://tv.vietanhtv.top/vieon/vieon.php?id=dong-thap-1
 
 #EXTINF:0 tvg-id="dongthap2" group-title="Địa phương" tvg-logo="https://i.imgur.com/WXebESa.png",Đồng Tháp 2
-https://618b88f69e53b.streamlock.net/THDT2/thdttv2/chunklist.m3u8
+https://tv.vietanhtv.top/vieon/vieon.php?id=dong-thap-2
 
 #EXTINF:-1 tvg-id="vinhlong1hd" group-title="Địa phương" tvg-logo="https://i.imgur.com/gvPtTR2.png",Vĩnh Long 1
 https://tv.vietanhtv.top/vieon/vieon.php?id=thvl1-hd
@@ -111,7 +111,7 @@ https://tv.vietanhtv.top/vieon/vieon.php?id=thvl3-hd
 https://tv.vietanhtv.top/vieon/vieon.php?id=thvl4-hd
 
 #EXTINF:-1 tvg-id="vinhlong5hd" group-title="Địa phương" tvg-logo="https://raw.githubusercontent.com/ntd249/logochannel/refs/heads/main/THVL5_VinhLong.png",Vĩnh Long 5
-https://vmttv.dpdns.org/tv360/?id=91
+https://tv.vietanhtv.top/vieon/vieon.php?id=tra-vinh-1
 #EXTINF:-1 tvg-id="thvl-fast_phim" group-title="Địa phương" tvg-logo="https://static3.thvli.vn/assets/thumbnail/2026/11/09/vombh4o4_buttonchanels_thvl_2026_phim.png",thvl phim
 https://amg30823-amg30823c5-amgplt0985.playout.now3.amagi.tv/ts-ap-s1-n1/playlist/amg30823-amg30823c5-amgplt0985/playlist.m3u8
 #EXTINF:-1 tvg-id="thvl-fast_giai-tri" group-title="Địa phương" tvg-logo="https://static3.thvli.vn/assets/thumbnail/2026/11/09/j159617q_buttonchanels_thvl_2026_giaitri.png",thvl giải trí
@@ -123,22 +123,22 @@ https://amg30823-amg30823c7-amgplt0985.playout.now3.amagi.tv/ts-ap-s1-n1/playlis
 #EXTINF:-1 tvg-id="thvl-fast_chuyen-de" group-title="Địa phương" tvg-logo="https://static3.thvli.vn/assets/thumbnail/2026/11/09/83hnkzf9_buttonchanels_thvl_2026_chuyende.png",thvl chuyên đề
 https://amg30823-amg30823c8-amgplt0985.playout.now3.amagi.tv/ts-ap-s1-n1/playlist/amg30823-amg30823c8-amgplt0985/playlist.m3u8
 #EXTINF:-1 tvg-id="htvcthuanviet" group-title="HTVC" tvg-logo="https://i.imgur.com/xmISDWo.png" ,HTVC Thuần Việt
-https://vmttv.dpdns.org/tv360/?id=13
+https://tv.vietanhtv.top/vieon/vieon.php?id=htvc-thuan-viet-hd
 
 #EXTINF:-1 tvg-id="htvcdulichhd" group-title="HTVC" tvg-logo="https://i.imgur.com/XxIO0E0.png",HTVC DU LỊCH & CUỘC SỐNG
 https://tv.vietanhtv.top/vieon/vieon.php?id=htvc-du-lich-cuoc-song
 
 #EXTINF:-1 tvg-id="htvcgiadinhhd" group-title="HTVC" tvg-logo="https://i.imgur.com/KxWRNH6.png" ,HTVC GIA ĐÌNH
-https://vmttv.dpdns.org/tv360/?id=11
+https://tv.vietanhtv.top/vieon/vieon.php?id=htvc-gia-dinh
 
 #EXTINF:-1 tvg-id="htvcphunuhd" group-title="HTVC" tvg-logo="https://i.imgur.com/PLliKL6.png",HTVC Phụ Nữ
-https://vmttv.dpdns.org/tv360/?id=12
+https://tv.vietanhtv.top/vieon/vieon.php?id=htvc-phu-nu
 
 #EXTINF:-1 tvg-id="htvcphimhd" group-title="HTVC" tvg-logo="https://i.imgur.com/SXV3ya9.png",HTVC Phim
-https://vmttv.dpdns.org/tv360/?id=15
+https://tv.vietanhtv.top/vieon/vieon.php?id=htvc-phim
 
 #EXTINF:-1 tvg-id="htvcplushd" group-title="HTVC" tvg-logo="https://i.imgur.com/SQ9cLJj.png" ,HTVC PLUS
-https://vmttv.dpdns.org/tv360/?id=132
+https://tv.vietanhtv.top/vieon/vieon.php?id=htvc-plus
 
 #EXTINF:-1 tvg-id="tvbvn" group-title="TVB" tvg-logo="https://tvbaw-na.s3.us-west-1.amazonaws.com/hb/TVB%20Vietnam%20Banner_Side.jpg", TVB VIỆT NAM
 https://amg01868-amg01868c3-tvbanywhere-us-4491.playouts.now.amagi.tv/playlist1080p.m3u8
