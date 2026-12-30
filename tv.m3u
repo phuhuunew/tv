@@ -3,7 +3,7 @@
 
 # VTV
 #EXTINF:-1 tvg-id="vtv1" tvg-group-logo="https://bom.so/ZnBKQ7" group-title="VTV" tvg-logo="https://raw.githubusercontent.com/ntd249/logochannel/refs/heads/main/VTV1.png",VTV1
-https://vmttv.dpdns.org/tv360/?id=vtv1
+https://luuchieu.truyenhinhso.vn/media/live/C90B082632CD4A75F4B3EDB3/index.m3u8
 
 #EXTINF:-1 tvg-id="vtv2" group-title="VTV" tvg-logo="https://raw.githubusercontent.com/ntd249/logochannel/refs/heads/main/VTV2.png",VTV2
 https://vmttv.dpdns.org/tv360/?id=vtv2
@@ -60,13 +60,13 @@ https://fast-channel-stg.vtvdigital.vn/playout/releases/go-20261013/channels/aut
 https://fast-channel-stg.vtvdigital.vn/playout/releases/go-20261013/channels/auto-du-lich-kham-pha/master.m3u8
 
 #EXTINF:-1 tvg-id="vietnamtoday" group-title="VTV" tvg-logo="https://raw.githubusercontent.com/ntd249/logochannel/refs/heads/main/VTV_VietnamToday.png",VIỆT NAM TODAY
-https://tv.vietanhtv.top/vieon/vieon.php?id=
+https://tv.vietanhtv.top/vieon/vieon.php?id=vietnam-today
 
 #EXTINF:-1 tvg-id="antvhd" group-title="Thiết yếu" tvg-logo="https://i.imgur.com/eGkFbAh.png",AN NINH TV
-https://tv.vietanhtv.top/vieon/vieon.php?id=
+https://tv.vietanhtv.top/vieon/vieon.php?id=an-ninh-hd
 
 #EXTINF:-1 tvg-id="qpvnhd" group-title="Thiết yếu" tvg-logo="https://i.imgur.com/UIGZw0y.png",QPVN
-https://tv.vietanhtv.top/vieon/vieon.php?id=
+https://tv.vietanhtv.top/vieon/vieon.php?id=quoc-phong-hd
 #--*.*--HTV--*.*--#
 #EXTINF:-1 tvg-id="htv1" tvg-group-logo="https://bom.so/uJvwTF" group-title="HTV" tvg-logo="https://i.imgur.com/oLm4dbV.png",HTV1
 https://tv.vietanhtv.top/vieon/vieon.php?id=htv1
