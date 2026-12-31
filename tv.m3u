@@ -62,10 +62,10 @@ https://fast-channel-stg.vtvdigital.vn/playout/releases/go-20261013/channels/aut
 https://tv.vietanhtv.top/vieon/vieon.php?id=vietnam-today
 
 #EXTINF:-1 tvg-id="antvhd" group-title="Thiết yếu" tvg-logo="https://i.imgur.com/eGkFbAh.png",AN NINH TV
-https://tv.vietanhtv.top/vieon/vieon.php?id=an-ninh-hd
+https://live-diaphuong-aws.vtvdigital.vn/2IjMcC_rhXmauZMFUtxcWQ/1798826400/aws-dp/antv/playlist.m3u8
 
 #EXTINF:-1 tvg-id="qpvnhd" group-title="Thiết yếu" tvg-logo="https://i.imgur.com/UIGZw0y.png",QPVN
-https://tv.vietanhtv.top/vieon/vieon.php?id=quoc-phong-hd
+https://live-diaphuong-aws.vtvdigital.vn/h1UlIE-0-qM2bgeiXkh7Rg/1798826400/aws-dp/qpvn/playlist.m3u8
 #--*.*--HTV--*.*--#
 #EXTINF:-1 tvg-id="htv1" tvg-group-logo="https://bom.so/uJvwTF" group-title="HTV" tvg-logo="https://i.imgur.com/oLm4dbV.png",HTV1
 https://tv.vietanhtv.top/vieon/vieon.php?id=htv1
@@ -92,25 +92,22 @@ https://tv.vietanhtv.top/vieon/vieon.php?id=htv9-hd
 https://tv.vietanhtv.top/vieon/vieon.php?id=htv-the-thao
 
 #EXTINF:0 tvg-id="dongthap1" group-title="Địa phương" tvg-logo="https://i.imgur.com/UfOw13y.png",Đồng Tháp 1
-https://618b88f69e53b.streamlock.net/THDT/thdttv/playlist.m3u8
+https://live-diaphuong-aws.vtvdigital.vn/24n3TpCXWjL-kikhuEXp-Q/1798826400/aws-dp/dongthaptv/playlist.m3u8
 
 #EXTINF:0 tvg-id="dongthap2" group-title="Địa phương" tvg-logo="https://i.imgur.com/WXebESa.png",Đồng Tháp 2
 https://618b88f69e53b.streamlock.net/THDT2/thdttv2/chunklist.m3u8
 
 #EXTINF:-1 tvg-id="vinhlong1hd" group-title="Địa phương" tvg-logo="https://i.imgur.com/gvPtTR2.png",Vĩnh Long 1
-https://tv.vietanhtv.top/vieon/vieon.php?id=thvl1-hd
+	https://live-diaphuong-aws.vtvdigital.vn/Mv0gxFN3QebUaEqMr5rTWw/1798826400/aws-dp/vinhlongtv/playlist.m3u8
 
 #EXTINF:-1 tvg-id="vinhlong2hd" group-title="Địa phương" tvg-logo="https://i.imgur.com/wYadDFn.png" ,Vĩnh Long 2
 https://tv.vietanhtv.top/vieon/vieon.php?id=thvl2-hd
 
 #EXTINF:-1 tvg-id="vinhlong3hd" group-title="Địa phương" tvg-logo="https://i.imgur.com/B8S0dyG.png" ,Vĩnh Long 3
-https://tv.vietanhtv.top/vieon/vieon.php?id=thvl3-hd
-
-#EXTINF:-1 tvg-id="vinhlong4hd" group-title="Địa phương" tvg-logo="https://i.imgur.com/xYalJzh.png",Vĩnh Long 4
-https://tv.vietanhtv.top/vieon/vieon.php?id=thvl4-hd
+ttps://live.thvli.vn/thvl3/playlist.m3u8?app=141214&sig=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ2ZXIiOjIsInVpZCI6ImU1YTllNGYwLWZkMGYtNGU3Ni05NzdmLWI2NDNkOGU2ZmMyZCIsImFwcCI6MTQxMjE0LCJkZXYiOiJNb3ppbGxhLzUuMCAoWDExOyBMaW51eCB4ODZfNjQpIEFwcGxlV2ViS2l0LzUzNy4zNiAoS0hUTUwsIGxpa2UgR2Vja28pIENocm9tZS8xNTkuMC4wLjAgU2FmYXJpLzUzNy4zNiIsImNpcCI6IjExNi4xMDkuMTM4LjUxIiwicGxhIjoid2ViIiwiaWF0IjoxNzk4NzM2MTkwfQ.4EqIkelcxfiNxTxd8C6WqGD4_3IieCHbOKTEezkgeUA
 
 #EXTINF:-1 tvg-id="vinhlong5hd" group-title="Địa phương" tvg-logo="https://raw.githubusercontent.com/ntd249/logochannel/refs/heads/main/THVL5_VinhLong.png",Vĩnh Long 5
-https://tv.vietanhtv.top/vieon/vieon.php?id=tra-vinh-1
+https://live.thvli.vn/thvl5/thvli-drm/thvl5-1080p/chunks.m3u8?app=141214&sig=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ2ZXIiOjIsInVpZCI6Ijg5MTQ2ZjNmLWNlOGYtNDQzZi1hNTM4LWM1YjBiY2JjMzMxZiIsImFwcCI6MTQxMjE0LCJkZXYiOiJNb3ppbGxhLzUuMCAoWDExOyBMaW51eCB4ODZfNjQpIEFwcGxlV2ViS2l0LzUzNy4zNiAoS0hUTUwsIGxpa2UgR2Vja28pIENocm9tZS8xNTkuMC4wLjAgU2FmYXJpLzUzNy4zNiIsImNpcCI6IjExNi4xMDkuMTM4LjUxIiwicGxhIjoid2ViIiwiaWF0IjoxNzk4NzM2MjM3fQ.0fiHn14CMcPRQHh2vls_eCCiHVrLJRHh-gzSSVDppYE
 #EXTINF:-1 tvg-id="thvl-fast_phim" group-title="Địa phương" tvg-logo="https://static3.thvli.vn/assets/thumbnail/2026/11/09/vombh4o4_buttonchanels_thvl_2026_phim.png",thvl phim
 https://amg30823-amg30823c5-amgplt0985.playout.now3.amagi.tv/ts-ap-s1-n1/playlist/amg30823-amg30823c5-amgplt0985/playlist.m3u8
 #EXTINF:-1 tvg-id="thvl-fast_giai-tri" group-title="Địa phương" tvg-logo="https://static3.thvli.vn/assets/thumbnail/2026/11/09/j159617q_buttonchanels_thvl_2026_giaitri.png",thvl giải trí
