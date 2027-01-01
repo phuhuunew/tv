@@ -236,7 +236,7 @@ https://freem3u.xyz/api/live/play.m3u8?vid=60
 https://freem3u.xyz/api/live/play.m3u8?vid=59
 
 #EXTINF:0 tvg-id="gialai" group-title="Địa phương" tvg-logo="https://raw.githubusercontent.com/ntd249/logochannel/refs/heads/main/GTV_GiaLai.png",Gia Lai
-https://tv.gialaitv.vn/tv.m3u8
+https://freem3u.xyz/api/live/play.m3u8?vid=55
 
 #EXTINF:0 tvg-id="ninhbinh" group-title="Địa phương" tvg-logo="https://i.imgur.com/XuYnZWe.png",Ninh Bình
 https://live.mediatech.vn/live/28597f8fd7ea5064d0f84ab00b3699dfd86/playlist.m3u8
