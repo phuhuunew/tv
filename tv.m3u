@@ -92,7 +92,7 @@ https://tv.vietanhtv.top/vieon/vieon.php?id=htv9-hd
 https://tv.vietanhtv.top/vieon/vieon.php?id=htv-the-thao
 
 #EXTINF:0 tvg-id="dongthap1" group-title="Địa phương" tvg-logo="https://i.imgur.com/UfOw13y.png",Đồng Tháp 1
-https://live-diaphuong-aws.vtvdigital.vn/24n3TpCXWjL-kikhuEXp-Q/1798826400/aws-dp/dongthaptv/playlist.m3u8
+https://618b88f69e53b.streamlock.net/THDT/thdttv/playlist.m3u8
 
 #EXTINF:0 tvg-id="dongthap2" group-title="Địa phương" tvg-logo="https://i.imgur.com/WXebESa.png",Đồng Tháp 2
 https://618b88f69e53b.streamlock.net/THDT2/thdttv2/chunklist.m3u8
@@ -141,7 +141,7 @@ https://amg01868-amg01868c3-tvbanywhere-us-4491.playouts.now.amagi.tv/playlist10
 
 #-*--Địa phương-*--#
 #EXTINF:0 tvg-id="tayninh1" group-title="Địa phương" tvg-logo="https://raw.githubusercontent.com/ntd249/logochannel/refs/heads/main/TN_TayNinh.png",Tây Ninh
-https://live-diaphuong-aws.vtvdigital.vn/RgB9CkWNgXjaXhox7Zdixw/1798740000/aws-dp/tayninhtv/live/tayninhtv_720p/chunks.m3u8
+https://live.mediatech.vn/live/2851dc2c9af68834814a89e61db0faee561/playlist.m3u8
 
 #EXTINF:0 tvg-id="angiang1" group-title="Địa phương" tvg-logo="https://raw.githubusercontent.com/ntd249/logochannel/refs/heads/main/ATV1_AnGiang.png",An Giang 1
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36
