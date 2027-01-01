@@ -194,7 +194,7 @@ https://cdn.drt.vn/live/285a27750861b964c27af22091662a74f2f/playlist.m3u8
 https://live.baolaocai.vn/channel2/stream.m3u8
 
 #EXTINF:0 tvg-id="dienbien" group-title="Địa phương" tvg-logo="https://i.imgur.com/Rky1N5S.png",Điện Biên
-https://ott4.nethubtv.vn/live/dbientv/chunklist_2.m3u8
+https://freem3u.xyz/api/live/play.m3u8?vid=52
 
 #EXTINF:0 tvg-id="bac-ninh" group-title="Địa phương" tvg-logo="https://raw.githubusercontent.com/ntd249/logochannel/refs/heads/main/BTV_BacNinh.png",Bắc Ninh
 http://live-hq.evgcdn.net/live/285f5f227e988ab4445a2138091d3d62e8d/chunklist.m3u8
@@ -330,7 +330,7 @@ https://freem3u.xyz/api/live/play.m3u8?vid=179
 #EXTINF:-1 group-title="VTVcab" tvg-logo="https://i.imgur.com/2xT5HFx.png",ON Life
 https://freem3u.xyz/api/live/play.m3u8?vid=188
 #EXTINF:-1 tvg-id="sctv1hd" group-title="SCTV" tvg-logo="https://raw.githubusercontent.com/PhatBee/phatbeetv/refs/heads/main/logo/SCTV/SCTV1.png",SCTV1
-https://vmttv.dpdns.org/VTVGo/?sctv1
+https://vtvgolive-sctv.vtvdigital.vn/rsZtGCOTsUdwLzBqg-fLFA/1798845385/asdfasdvgas2vtvsctv/1/masterh264.m3u8
 #EXTINF:-1 tvg-id="sctv2hd" group-title="SCTV" tvg-logo="https://raw.githubusercontent.com/PhatBee/phatbeetv/refs/heads/main/logo/SCTV/SCTV2.png",SCTV2 TODAY TV
 https://vtvgolive-sctvdrm.vtvdigital.vn/manifest/sctv2/master.m3u8
 
@@ -388,7 +388,7 @@ https://vtvgolive-sctvdrm.vtvdigital.vn/manifest/sctv18/master.m3u8
 https://vtvgolive-sctvdrm.vtvdigital.vn/manifest/sctv19/master.m3u8
 
 #EXTINF:-1 tvg-id="sctv21hd" group-title="SCTV" tvg-logo="https://raw.githubusercontent.com/PhatBee/phatbeetv/refs/heads/main/logo/SCTV/SCTV21.png",SCTV21 (Việt Nam ký ức)
-https://vtvgolive-sctvdrm.vtvdigital.vn/manifest/sctv21/master.m3u8
+https://vtvgolive-sctv.vtvdigital.vn/jey1ejJKsudiA4sla0bvzA/1798845295/bdnc6qbiq1vtvsctv/21/index.m3u8
 
 #EXTINF:-1 tvg-id="sctv22hd" group-title="SCTV" tvg-logo="https://raw.githubusercontent.com/PhatBee/phatbeetv/refs/heads/main/logo/SCTV/SCTV22.png", SCTV22
 #EXTVLCOPT:http-user-agent=Dalvik/2.1.0
