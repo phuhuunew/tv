@@ -209,10 +209,10 @@ https://freem3u.xyz/api/live/play.m3u8?vid=48
 http://stream.langsontv.vn/live/285c78da0c246524c90917842f8de03bd21/chunklist.m3u8
 
 #EXTINF:0 tvg-id="tuyenquang" group-title="Địa phương" tvg-logo="https://i.imgur.com/6RPgRE7.png",Tuyên Quang
-https://live.mediatech.vn/live/2858e0e3ef3174443ae90f26ba4a8f0643f/playlist.m3u8
+https://freem3u.xyz/api/live/play.m3u8?vid=92
 
 #EXTINF:0 tvg-id="thainguyen" group-title="Địa phương" tvg-logo="https://raw.githubusercontent.com/ntd249/logochannel/refs/heads/main/TN_ThaiNguyen.png",Thái Nguyên
-https://streaming.thainguyentv.vn/hls/livestream.m3u8
+https://freem3u.xyz/api/live/play.m3u8?vid=88
 
 #EXTINF:0 tvg-id="phutho" group-title="Địa phương" tvg-logo="https://i.imgur.com/5OZ2hAB.png",Phú Thọ
 https://freem3u.xyz/api/live/play.m3u8?vid=77
